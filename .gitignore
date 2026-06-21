@@ -1,0 +1,13 @@
+target
+dist
+.idea
+.vscode
+imgs
+images
+node_modules
+
+config.json
+credentials.json
+static
+logs
+
