@@ -2,7 +2,11 @@
 
 从服务器上浏览图片，删除不想要的图片。
 
-只有一个jar包，干净无依赖。
+运行只需要一个jar包，干净无依赖，如果没有配置文件会自己生成。
+
+***本仓库里的代码由 ai 生成***
+
+<video src="example.mp4"></video>
 
 ## 前端
 
@@ -20,7 +24,7 @@ npx vite build
 
 ## 后端
 
-前端打包会直接打到后端的静态目录里。
+前端打包会直接打到后端的静态目录里，直接访问后端服务就行。
 
 环境:
 
@@ -47,3 +51,8 @@ mvn package
 - windows: [restart.bat](backend/restart.bat)
 - linux: [restart.sh](backend/restart.sh)
 
+配置:
+
+如果当前目录没有 `credentials.json`，系统会生成一个。默认账号是 `admin`，密码 `admin123`，密码使用 `Bcrypt` 加密。可以在页面的管理用户页面可视化配置。
+
+如果当前目录没有 `config.json`，系统会生成一个。可以在页面可视化配置，一般来说看一眼就会。

@@ -1,0 +1,22 @@
+server:
+  port: 8002
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  pid:
+    file: app.pid
+
+logging:
+  level:
+    root: INFO
+    com.imgpicker: DEBUG
+
+app:
+  config-file: config.json
+  data-dir: ./data
+  credentials-file: credentials.json
+  auth:
+    token-expire-minutes: 1440
